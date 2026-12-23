@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TradeFlow - Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="login-container">
+
+        <h1>TradeFlow</h1>
+        <p>Trading & Portfolio Management</p>
+
+        <div class="login-card">
+
+            <h2>Welcome back</h2>
+            <p>Sign in to your trading account</p>
+
+            <form id="loginForm">
+
+                <label for="username">Username</label>
+
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="Enter your username"
+                    required
+                >
+
+                <label for="password">Password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit" id="loginButton">
+                    Sign In
+                </button>
+
+                <p id="errorMessage" role="alert"></p>
+
+            </form>
+
+        </div>
+
+        <footer>TradeFlow QA Lab | Demo Application</footer>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
